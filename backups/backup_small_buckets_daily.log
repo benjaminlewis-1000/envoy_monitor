@@ -781,3 +781,16 @@
 [2026-12-07T02:40:41]     deleting: low_rate_2026-12-04
 [2026-12-07T02:40:41]   daily_stats: keeping 7, deleting 1
 [2026-12-07T02:40:41]     deleting: daily_stats_2026-12-04
+[2026-12-08T02:40:02]   low_rate: backed up to /mnt/fast_storage/backups/solar/envoy_small_buckets_daily/low_rate_2026-12-08
+[2026-12-08T02:40:05]   low_rate: restore check OK (12540 points match)
+[2026-12-08T02:40:07]   computed_information: backed up to /mnt/fast_storage/backups/solar/envoy_small_buckets_daily/computed_information_2026-12-08
+[2026-12-08T02:40:24]   computed_information: restore check OK (3027 points match)
+[2026-12-08T02:40:25]   daily_stats: backed up to /mnt/fast_storage/backups/solar/envoy_small_buckets_daily/daily_stats_2026-12-08
+[2026-12-08T02:40:28]   daily_stats: restore check OK (74613 points match)
+[2026-12-08T02:40:28] Pruning old backups...
+[2026-12-08T02:40:28]   computed_information: keeping 7, deleting 1
+[2026-12-08T02:40:28]     deleting: computed_information_2026-12-05
+[2026-12-08T02:40:28]   low_rate: keeping 7, deleting 1
+[2026-12-08T02:40:28]     deleting: low_rate_2026-12-05
+[2026-12-08T02:40:28]   daily_stats: keeping 7, deleting 1
+[2026-12-08T02:40:28]     deleting: daily_stats_2026-12-05
